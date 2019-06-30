@@ -1,6 +1,9 @@
 Welcome to the researchHOWTO wiki!
+# Motivation
 
-A possible plan
+Doing research is hard. We want to document/refine the process and make it easier for others to learn how to do it. 
+
+# A possible plan
 * develop the content first
   * this can be guided via a knowledge graph
 * make the process verifiable through testing
