@@ -8,3 +8,8 @@ A possible plan
 * make the learning process adaptive
   * adjust the learning materials and paths based on testing results. 
   
+# references
+Some random papers 
+* Dziuban, Charles; Moskal, Patsy; Johnson, Constance; and Evans, Duncan (2017) "Adaptive Learning: A Tale of Two Contexts,"
+Current Issues in Emerging eLearning: Vol. 4 : Iss. 1 , Article 3.
+Available at: https://scholarworks.umb.edu/ciee/vol4/iss1/3
